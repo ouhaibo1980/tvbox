@@ -11,7 +11,7 @@
 {"url":"clan://localhost/tvbox/cache/10.html","name":"🌟10菜妮丝线路10🌟"},
 {"url":"clan://localhost/tvbox/cache/11.html","name":"🌟11极客线路11🌟"},
 {"url":"clan://localhost/tvbox/cache/12.html","name":"🌟12二月线路12🌟"},
-{"url":"clan://localhost/tvbox/cache/13.html","name":"🌟13多多线路13🌟"},
+{"url":"clan://localhost/tvbox/cache/13.html","name":"🌟13短剧线路13🌟"},
 {"url":"clan://localhost/tvbox/cache/14.html","name":"🌟14无名线路14🌟"},
 {"url":"clan://localhost/tvbox/cache/15.html","name":"🌟15嗷呜线路15🌟"},
 {"url":"clan://localhost/tvbox/cache/16.html","name":"🌟16宝盒线路16🌟"},
